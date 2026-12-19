@@ -5,6 +5,7 @@
   font-family: 'RPGAwesome';
   src: url('#{$ra-font-path}/rpgawesome-webfont.eot?v=#{$ra-version}');
   src: url('#{$ra-font-path}/rpgawesome-webfont.eot?#iefix&v=#{$ra-version}') format('embedded-opentype'),
+    url('#{$ra-font-path}/rpgawesome-webfont.woff2?v=#{$ra-version}') format('woff2'),
     url('#{$ra-font-path}/rpgawesome-webfont.woff?v=#{$ra-version}') format('woff'),
     url('#{$ra-font-path}/rpgawesome-webfont.ttf?v=#{$ra-version}') format('truetype'),
     url('#{$ra-font-path}/rpgawesome-webfont.svg?v=#{$ra-version}#rpg-awesome') format('svg');
